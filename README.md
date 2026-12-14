@@ -1,8 +1,8 @@
 # Thermal model of a two-zone building (EVA project)
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/parand7/eva/HEAD)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/parand7/EVA-Project)
 
-**Team:** _add the names of the team members here_
+**ُStudent** Parisa Parand
 
 Dynamic thermal model of a two-zone building, made with the method of
 [Dynamic Models for Building Energy Management](https://github.com/cghiaus/dm4bem):
@@ -28,5 +28,5 @@ The weather data are the typical meteorological year of Zurich-Fluntern (TMYx 20
 - `figures/` – plan, thermal circuit and result figures.
 - `environment.yml` – packages needed to run the notebooks (also on MyBinder).
 
-Run the notebooks in order on [MyBinder](https://mybinder.org/v2/gh/parand7/eva/HEAD) or locally with
+Run the notebooks in order on [MyBinder](https://mybinder.org/v2/gh/parand7/EVA-Project) or locally with
 `conda env create -f environment.yml`.
