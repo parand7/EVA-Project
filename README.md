@@ -1,6 +1,6 @@
 # Thermal model of a two-zone building (EVA project)
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/parand7/EVA-Project)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/parand7/EVA-Project/HEAD)
 
 **ُStudent** Parisa Parand
 
@@ -28,5 +28,5 @@ The weather data are the typical meteorological year of Zurich-Fluntern (TMYx 20
 - `figures/` – plan, thermal circuit and result figures.
 - `environment.yml` – packages needed to run the notebooks (also on MyBinder).
 
-Run the notebooks in order on [MyBinder](https://mybinder.org/v2/gh/parand7/EVA-Project) or locally with
+Run the notebooks in order on [MyBinder](https://mybinder.org/v2/gh/parand7/EVA-Project/HEAD) or locally with
 `conda env create -f environment.yml`.
