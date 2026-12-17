@@ -47,10 +47,10 @@ Branches: main path through the walls q0-q15, direct branches q16-q22
  q3   θ2 -> θ3     conduction, half insulation
  q4   θ3 -> θ4     conduction, half insulation
  q5   θ4 -> θ5     indoor convection + radiation
- q6   θ5 -> θ6     indoor convection, partition (zone 1)
+ q6   θ5 -> θ6     indoor convection + radiation, partition (zone 1)
  q7   θ6 -> θ7     conduction, half partition
  q8   θ7 -> θ8     conduction, half partition
- q9   θ8 -> θ9     indoor convection, partition (zone 2)
+ q9   θ8 -> θ9     indoor convection + radiation, partition (zone 2)
  q10  θ10 -> θ9    indoor convection + radiation
  q11  θ11 -> θ10   conduction, half insulation
  q12  θ12 -> θ11   conduction, half insulation
